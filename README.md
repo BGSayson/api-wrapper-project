@@ -5,7 +5,7 @@
 #### Get all characters
 List of all characters
 
-```http
+```
   GET api/v1/genshindev/characters
 ```
 
