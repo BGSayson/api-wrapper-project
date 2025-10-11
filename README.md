@@ -5,7 +5,7 @@
 #### Get all characters
 List of all characters
 
-```http
+```
   GET api/v1/genshindev/characters
 ```
 
@@ -26,7 +26,7 @@ Sample response:
 #### Get all artifacts
 List of all artifacts
 
-```http
+```
   GET api/v1/genshindev/artifacts
 ```
 
@@ -45,7 +45,7 @@ Sample response:
 #### Get all bosses
 Weekly bosses in the game
 
-```http
+```
   GET api/v1/genshindev/bosses
 ```
 
@@ -57,7 +57,7 @@ Weekly bosses in the game
 #### Get consumable types in the games
 Consumable types
 
-```http
+```
   GET api/v1/genshindev/consumables
 ```
 
@@ -68,7 +68,7 @@ Consumable types
 #### Get all food type consumables
 List of all food consumables
 
-```http
+```
   GET api/v1/genshindev/consumables/food
 ```
 
@@ -79,7 +79,7 @@ List of all food consumables
 #### Get all potions type consumables
 List of all potions
 
-```http
+```
   GET api/v1/genshindev/consumables/potions
 ```
 
@@ -90,7 +90,7 @@ List of all potions
 #### Get all domains
 List of all weapon/talent book domains
 
-```http
+```
   GET api/v1/genshindev/domains
 ```
 
@@ -101,7 +101,7 @@ List of all weapon/talent book domains
 #### Get all elements
 List of elemental types in the game
 
-```http
+```
   GET api/v1/genshindev/elements
 ```
 
@@ -118,14 +118,14 @@ Sample response:
     ...
 ```
 To view further details of each element:
-```http
+```
     GET api/v1/genshindev/elements/{element_name}
 ```
 
 #### Get all enemies
 List of regular/elite enemies
 
-```http
+```
   GET api/v1/genshindev/enemies
 ```
 
@@ -137,7 +137,7 @@ List of regular/elite enemies
 #### Get all material type
 List of material types
 
-```http
+```
   GET api/v1/genshindev/materials
 ```
 
@@ -146,7 +146,7 @@ List of material types
 | `string` |
 
 To view further details of each material type, enter the material type name listed from /materials:
-```http
+```
     GET api/v1/genshindev/materials/{material_type_name}
 ```
 
@@ -154,7 +154,7 @@ To view further details of each material type, enter the material type name list
 #### Get all nations
 Lists the seven nations of Teyvat
 
-```http
+```
   GET api/v1/genshindev/nations
 ```
 
@@ -165,7 +165,7 @@ Lists the seven nations of Teyvat
 #### Get all weapons
 Lists all the in-game weapons
 
-```http
+```
   GET api/v1/genshindev/weapons
 ```
 
