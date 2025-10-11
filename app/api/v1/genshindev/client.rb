@@ -3,6 +3,10 @@ module V1::Genshindev
     def self.characters
       Request.call(http_method: "get", endpoint: "characters")
     end
+
+    def self.bad_route
+      Request.call(http_method: "get", endpoint: "/wrong-path")
+    end
     
     def self.artifacts
       Request.call(http_method: "get", endpoint: "artifacts")
@@ -26,6 +30,10 @@ module V1::Genshindev
     
     def self.domains
       Request.call(http_method: "get", endpoint: "domains")
+    end
+
+    def self.elements
+      Request.call(http_method: "get", endpoint: "elements")
     end
     
     def self.anemo

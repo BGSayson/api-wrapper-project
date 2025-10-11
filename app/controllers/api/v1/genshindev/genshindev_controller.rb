@@ -1,5 +1,10 @@
 module Api::V1::Genshindev
   class GenshindevController < ApplicationController
+    def get_error
+      response = V1::Genshindev::Client.bad_route
+      render json: response
+    end
+    
     def get_characters
       response = V1::Genshindev::Client.characters
       render json: response

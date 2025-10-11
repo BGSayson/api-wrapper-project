@@ -1,6 +1,7 @@
 module V1::Genshindev
   class Request
-    BASE_URL = "https://genshin.jmp.blue/"
+    begin
+      BASE_URL = "https://genshin.jmp.blue/"
 
     def self.call(http_method:, endpoint:)
       response = RestClient::Request.execute(
@@ -9,6 +10,9 @@ module V1::Genshindev
         headers: {"Content-Type" => "application/json"}
       )
       JSON.parse(response.body)
+    rescue RestClient::ExceptionWithResponse => e
+      { code: e.http_code, status: e.message, data: Errors.map(e.http_code) }
+    end
     end
   end
 end

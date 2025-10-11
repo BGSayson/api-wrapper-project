@@ -37,6 +37,8 @@ Rails.application.routes.draw do
         get "/materials/weapon-experience", to: "genshindev#get_weapon_experience"
         get "/nations", to: "genshindev#get_nations"
         get "/weapons", to: "genshindev#get_weapons"
+
+        get "/bad_route", to: "genshindev#get_error"
       end
     end
   end
